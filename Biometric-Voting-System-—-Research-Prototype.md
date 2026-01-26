@@ -6,7 +6,7 @@ Sprint Duration: Jan 13 – Jan 15
 Sprint Owner: Product Manager / Developer (Self)
 Status: ✅ Completed & Deployed
 
-📌 Sprint Objective
+ #  Sprint Objective
 
 The goal of Sprint 0 was to lay a strong technical and architectural foundation for the Biometric Voting MVP.
 
@@ -16,7 +16,7 @@ Can we build and deploy a secure, verifiable backend that future voting actions 
 
 This sprint intentionally prioritized correctness, integrity, and deployability over feature richness.
 
-🎯 What We Set Out to Achieve
+ #  What We Set Out to Achieve
 
 By the end of Sprint 0, the system should:
 
@@ -162,7 +162,7 @@ Frontend will be developed independently in later sprints
 
 This mirrors real-world system design.
 
-💡 Key Learnings (PM Perspective)
+💡 Key Learnings 
 
 Deployment-first thinking matters
 Catching deployment issues early avoided major risks later.
